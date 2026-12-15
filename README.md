@@ -1,12 +1,12 @@
 # Manual QA Testing Portfolio
 
-Hi, I'm **Syed Noorulla Hussaini**, a Manual Software Tester focused on functional, UI/UX, and negative testing for web applications. This repository showcases my test case design, defect tracking, and QA documentation.
+Hi, I'm **Syed Noorulla Hussaini**, a Manual Software Tester focused on functional, UI/UX, CRUD, and negative validation testing for web applications. This repository showcases my test case design, defect reporting, and QA documentation across three domains.
 
 ---
 
 ## Testing Skills & Environment
-* **Testing Types:** Functional Testing, Negative Testing, Exploratory Testing, UI/UX Testing, Regression Testing
-* **Documentation:** Test Case Design (Excel), Bug Reporting, Visual Evidence Capture
+* **Testing Types:** Functional Testing, Negative Testing, CRUD Testing, Exploratory Testing, UI/UX Testing, Regression Testing
+* **Documentation:** Test Case Design (Excel), Defect Reporting, Test Summary Reporting, Visual Evidence Capture
 * **Test Environment:** Windows, Google Chrome (1920x1080)
 
 ---
@@ -34,6 +34,17 @@ Hi, I'm **Syed Noorulla Hussaini**, a Manual Software Tester focused on function
 
 ---
 
-## Contact
+### Project 3: OrangeHRM (Enterprise HR Management SaaS)
+* **Application Tested:** [OrangeHRM Demo](https://opensource-demo.orangehrmlive.com)
+* **Scope:** Admin authentication and PIM employee lifecycle workflows (Create, Search, Delete, and input field validation).
+* **Deliverables Included:**
+  * **`OrangeHRM_TestCases.xlsx`** — Positive & negative CRUD test cases and defect reports.
+  * **`Bug_01_Invalid_Name_Characters_Accepted.png`** — Input validation defect allowing numbers and special symbols (`12345@@@ 999###`) in employee name fields.
+  * **`Bug_02_Invalid_Employee_ID_Format.png`** — Input validation defect allowing negative numbers and special characters (`-999@@@`) in the Employee ID field.
+
+---
+
+## Summary Report & Contact
+* **Executive Summary:** `Manual_QA_Test_Summary_Report.pdf`
 * **LinkedIn:** [linkedin.com/in/syed-noorulla-012b80256](https://www.linkedin.com/in/syed-noorulla-012b80256)
 * **Email:** syednoorullahussain01i@gmail.com
