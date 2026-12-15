@@ -45,6 +45,6 @@ Hi, I'm **Syed Noorulla Hussaini**, a Manual Software Tester focused on function
 ---
 
 ## Summary Report & Contact
-* **Executive Summary:** `Manual_QA_Test_Summary_Report.pdf`
+* **Executive Summary:** [Manual QA Test Summary Report.pdf](./Manual%20QA%20Test%20Summary%20Report.pdf)
 * **LinkedIn:** [linkedin.com/in/syed-noorulla-012b80256](https://www.linkedin.com/in/syed-noorulla-012b80256)
 * **Email:** syednoorullahussain01i@gmail.com
